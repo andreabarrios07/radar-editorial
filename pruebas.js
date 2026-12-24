@@ -1,0 +1,15 @@
+const assert=require('node:assert/strict'), elegir=require('./radar'), filas=require('./ejemplo.json');
+const r=elegir(filas);
+assert.equal(r.edicion.length,3);
+assert.equal(new Set(r.edicion.map(x=>x.tema)).size,3);
+assert.equal(elegir([]).edicion.length,0);
+const a=filas[0];
+assert.equal(elegir([a,a]).registro[1].motivo,'fuente repetida');
+assert.equal(elegir([{...a,fuente:'http://ejemplo.com'}]).edicion.length,0);
+assert.equal(elegir([{}]).registro[0].motivo,'incompleta');
+assert.ok(!('privado' in elegir([{...a,privado:'x'}]).edicion[0]));
+const nodos=require('./flujo.json').nodes;
+const entrada=Function(nodos[1].parameters.jsCode)();
+const resultado=Function('$input',nodos[2].parameters.jsCode)({all:()=>entrada});
+assert.deepEqual(resultado[0].json,r);
+console.log('8 comprobaciones superadas');

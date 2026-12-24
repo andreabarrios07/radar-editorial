@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "corteza",
+    "tema": "Neuronas",
+    "fecha_fuente": "2024",
+    "titulo": "Un milímetro cúbico de cerebro ocupó 1,4 petabytes",
+    "resumen": "Un equipo reconstruyó un fragmento de corteza temporal humana. En ese volumen identificó unas 57.000 células y 150 millones de sinapsis.",
+    "fuente": "https://research.google/pubs/a-connectomic-study-of-a-petascale-fragment-of-human-cerebral-cortex/",
+    "evidencia": "Artículo científico"
+  },
+  {
+    "slug": "brainobot",
+    "tema": "Robótica",
+    "fecha_fuente": "2026-09-15",
+    "titulo": "Un robot eligió con qué mano agarrar un bloque usando neuronas humanas",
+    "resumen": "Una cámara, un pequeño tejido cerebral cultivado y un programa colaboraron para distinguir dos letras y elegir una acción.",
+    "fuente": "https://www.biorxiv.org/content/10.64898/2026.09.09.750426v1.full",
+    "evidencia": "Prepublicación"
+  },
+  {
+    "slug": "citas",
+    "tema": "IA",
+    "fecha_fuente": "2026-12-01",
+    "titulo": "Una IA puede encontrar una cita real que contradice tu texto",
+    "resumen": "Google DeepMind presentó un flujo para comprobar si una referencia existe y si respalda la frase que la cita.",
+    "fuente": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "evidencia": "Fabricante"
+  },
+  {
+    "slug": "manada",
+    "tema": "Mercados",
+    "fecha_fuente": "2026-12-17",
+    "titulo": "¿Qué pasa si todos los agentes financieros toman la misma decisión?",
+    "resumen": "Una intervención publicada por el Banco de Pagos Internacionales advierte que modelos parecidos podrían amplificar el comportamiento de rebaño.",
+    "fuente": "https://www.bis.org/speeches/20261217-financial-stability-age-ai.pdf",
+    "evidencia": "Análisis institucional"
+  },
+  {
+    "slug": "mercados",
+    "tema": "Mercados",
+    "fecha_fuente": "2026-09-28",
+    "titulo": "¿Qué queda de una estrategia de IA cuando tiene que operar en tiempo real?",
+    "resumen": "Un estudio propone comparar las mismas estrategias con datos históricos, simulación en directo y operaciones reales.",
+    "fuente": "https://arxiv.org/abs/2609.34510",
+    "evidencia": "Prepublicación"
+  },
+  {
+    "slug": "vla",
+    "tema": "Robótica",
+    "fecha_fuente": "2026-11-10",
+    "titulo": "¿Qué tiene que aprender un robot para guardar una taza?",
+    "resumen": "Google DeepMind presentó Gemini Robotics 2.5, que combina lo que ve un robot con instrucciones para elegir movimientos.",
+    "fuente": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+    "evidencia": "Fabricante"
+  },
+  {
+    "slug": "marcha",
+    "tema": "Neuronas",
+    "fecha_fuente": "2023",
+    "titulo": "Un puente digital ayudó a una persona a volver a caminar",
+    "resumen": "Un sistema conectó señales del cerebro con estimulación de la médula espinal en una persona con lesión medular.",
+    "fuente": "https://www.nature.com/articles/s41586-023-06094-5",
+    "evidencia": "Artículo revisado"
+  },
+  {
+    "slug": "kinome",
+    "tema": "IA",
+    "fecha_fuente": "2026-12-10",
+    "titulo": "Un mapa con más de 150 millones de predicciones sobre señales celulares",
+    "resumen": "DeepMind y EMBL-EBI publicaron predicciones para seis especies, incluida la humana, sobre cómo unas proteínas transmiten señales a otras.",
+    "fuente": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "evidencia": "Anuncio científico"
+  },
+  {
+    "slug": "publicidad",
+    "tema": "Mercados",
+    "fecha_fuente": "2024",
+    "titulo": "Dos firmas acordaron pagar 400.000 dólares por afirmaciones engañosas sobre IA",
+    "resumen": "La SEC estadounidense anunció acuerdos con Delphia y Global Predictions por declaraciones sobre el uso de inteligencia artificial en sus servicios.",
+    "fuente": "https://www.sec.gov/newsroom/press-releases/2024-36",
+    "evidencia": "Regulador de EE. UU."
+  },
+  {
+    "slug": "capas",
+    "tema": "Robótica",
+    "fecha_fuente": "2026-12-01",
+    "titulo": "Un robot apila materiales tan finos que importa el ángulo de cada capa",
+    "resumen": "Un equipo presentó un sistema guiado por IA para construir estructuras con materiales bidimensionales superpuestos.",
+    "fuente": "https://www.nature.com/articles/s44460-026-00144-x",
+    "evidencia": "Artículo científico"
+  },
+  {
+    "slug": "honda",
+    "tema": "Neuronas",
+    "fecha_fuente": "2026-10-12",
+    "titulo": "Neuronas vivas ayudaron a un agente a orientarse en un mundo virtual",
+    "resumen": "Cortical Labs y Honda comunicaron más de 4.000 horas de interacción con un entorno simulado usando 26 equipos CL1.",
+    "fuente": "https://www.corticallabs.com/press/living-neurons-learn-to-navigate/",
+    "evidencia": "Fabricante"
+  },
+  {
+    "slug": "doom",
+    "tema": "Neuronas",
+    "fecha_fuente": "2026-02-25",
+    "titulo": "Neuronas jugando a DOOM, ¿qué prueba el video?",
+    "resumen": "Cortical Labs mostró cómo conectar neuronas vivas a un videojuego. La historia circuló después en X y Reddit.",
+    "fuente": "https://www.youtube.com/watch?v=yRV8fSw6HaE",
+    "evidencia": "Demostración"
+  },
+  {
+    "slug": "voz",
+    "tema": "Neuronas",
+    "fecha_fuente": "2025",
+    "titulo": "Una persona con ELA pudo escuchar una voz sintética mientras intentaba hablar",
+    "resumen": "Una neuroprótesis transformó actividad cerebral registrada mediante 256 microelectrodos en voz, con respuesta auditiva inmediata.",
+    "fuente": "https://www.nature.com/articles/s41586-025-09127-3",
+    "evidencia": "Artículo científico"
+  },
+  {
+    "slug": "swift",
+    "tema": "Robótica",
+    "fecha_fuente": "2023",
+    "titulo": "Swift compitió contra campeones de carreras de drones",
+    "resumen": "Un dron autónomo combinó aprendizaje por refuerzo con sensores a bordo para enfrentarse a pilotos profesionales en un circuito físico.",
+    "fuente": "https://www.nature.com/articles/s41586-023-06419-4",
+    "evidencia": "Artículo científico"
+  },
+  {
+    "slug": "alphaevolve",
+    "tema": "IA",
+    "fecha_fuente": "2025-05-14",
+    "titulo": "Una IA encontró cómo aprovechar mejor los centros de datos de Google",
+    "resumen": "Google atribuye a una mejora de AlphaEvolve la recuperación media del 0,7 % de sus recursos mundiales de cómputo.",
+    "fuente": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+    "evidencia": "Fabricante"
+  },
+  {
+    "slug": "ciclones",
+    "tema": "IA",
+    "fecha_fuente": "2026-08-06",
+    "titulo": "La IA que calcula varios futuros posibles para un huracán",
+    "resumen": "Durante la temporada atlántica de 2025, el Centro Nacional de Huracanes de EE. UU. recibió predicciones experimentales del sistema WN-C.",
+    "fuente": "https://www.nature.com/articles/s41586-026-10953-2",
+    "evidencia": "Artículo científico"
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "estado": "revisión humana",
+  "edicion": [
+    {
+      "titulo": "Un milímetro cúbico de cerebro ocupó 1,4 petabytes",
+      "tema": "Neuronas",
+      "fecha_fuente": "2024",
+      "resumen": "Un equipo reconstruyó un fragmento de corteza temporal humana. En ese volumen identificó unas 57.000 células y 150 millones de sinapsis.",
+      "fuente": "https://research.google/pubs/a-connectomic-study-of-a-petascale-fragment-of-human-cerebral-cortex/",
+      "evidencia": "Artículo científico"
+    },
+    {
+      "titulo": "Un robot eligió con qué mano agarrar un bloque usando neuronas humanas",
+      "tema": "Robótica",
+      "fecha_fuente": "2026-09-15",
+      "resumen": "Una cámara, un pequeño tejido cerebral cultivado y un programa colaboraron para distinguir dos letras y elegir una acción.",
+      "fuente": "https://www.biorxiv.org/content/10.64898/2026.09.09.750426v1.full",
+      "evidencia": "Prepublicación"
+    },
+    {
+      "titulo": "Una IA puede encontrar una cita real que contradice tu texto",
+      "tema": "IA",
+      "fecha_fuente": "2026-12-01",
+      "resumen": "Google DeepMind presentó un flujo para comprobar si una referencia existe y si respalda la frase que la cita.",
+      "fuente": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "evidencia": "Fabricante"
+    }
+  ],
+  "registro": [
+    {
+      "id": "corteza",
+      "motivo": "preselección"
+    },
+    {
+      "id": "brainobot",
+      "motivo": "preselección"
+    },
+    {
+      "id": "citas",
+      "motivo": "preselección"
+    },
+    {
+      "id": "manada",
+      "motivo": "reserva"
+    },
+    {
+      "id": "mercados",
+      "motivo": "reserva"
+    },
+    {
+      "id": "vla",
+      "motivo": "reserva"
+    },
+    {
+      "id": "marcha",
+      "motivo": "reserva"
+    },
+    {
+      "id": "kinome",
+      "motivo": "reserva"
+    },
+    {
+      "id": "publicidad",
+      "motivo": "reserva"
+    },
+    {
+      "id": "capas",
+      "motivo": "reserva"
+    },
+    {
+      "id": "honda",
+      "motivo": "reserva"
+    },
+    {
+      "id": "doom",
+      "motivo": "reserva"
+    },
+    {
+      "id": "voz",
+      "motivo": "reserva"
+    },
+    {
+      "id": "swift",
+      "motivo": "reserva"
+    },
+    {
+      "id": "alphaevolve",
+      "motivo": "reserva"
+    },
+    {
+      "id": "ciclones",
+      "motivo": "reserva"
+    }
+  ]
+}

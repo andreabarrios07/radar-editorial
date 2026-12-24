@@ -1,0 +1,70 @@
+{
+  "name": "Radar editorial local",
+  "active": false,
+  "nodes": [
+    {
+      "id": "1",
+      "name": "Inicio manual",
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Ejemplo local",
+      "parameters": {
+        "jsCode": "return [\n  {\n    \"slug\": \"corteza\",\n    \"tema\": \"Neuronas\",\n    \"fecha_fuente\": \"2024\",\n    \"titulo\": \"Un milímetro cúbico de cerebro ocupó 1,4 petabytes\",\n    \"resumen\": \"Un equipo reconstruyó un fragmento de corteza temporal humana. En ese volumen identificó unas 57.000 células y 150 millones de sinapsis.\",\n    \"fuente\": \"https://research.google/pubs/a-connectomic-study-of-a-petascale-fragment-of-human-cerebral-cortex/\",\n    \"evidencia\": \"Artículo científico\"\n  },\n  {\n    \"slug\": \"brainobot\",\n    \"tema\": \"Robótica\",\n    \"fecha_fuente\": \"2026-09-15\",\n    \"titulo\": \"Un robot eligió con qué mano agarrar un bloque usando neuronas humanas\",\n    \"resumen\": \"Una cámara, un pequeño tejido cerebral cultivado y un programa colaboraron para distinguir dos letras y elegir una acción.\",\n    \"fuente\": \"https://www.biorxiv.org/content/10.64898/2026.09.09.750426v1.full\",\n    \"evidencia\": \"Prepublicación\"\n  },\n  {\n    \"slug\": \"citas\",\n    \"tema\": \"IA\",\n    \"fecha_fuente\": \"2026-12-01\",\n    \"titulo\": \"Una IA puede encontrar una cita real que contradice tu texto\",\n    \"resumen\": \"Google DeepMind presentó un flujo para comprobar si una referencia existe y si respalda la frase que la cita.\",\n    \"fuente\": \"https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/\",\n    \"evidencia\": \"Fabricante\"\n  },\n  {\n    \"slug\": \"manada\",\n    \"tema\": \"Mercados\",\n    \"fecha_fuente\": \"2026-12-17\",\n    \"titulo\": \"¿Qué pasa si todos los agentes financieros toman la misma decisión?\",\n    \"resumen\": \"Una intervención publicada por el Banco de Pagos Internacionales advierte que modelos parecidos podrían amplificar el comportamiento de rebaño.\",\n    \"fuente\": \"https://www.bis.org/speeches/20261217-financial-stability-age-ai.pdf\",\n    \"evidencia\": \"Análisis institucional\"\n  },\n  {\n    \"slug\": \"mercados\",\n    \"tema\": \"Mercados\",\n    \"fecha_fuente\": \"2026-09-28\",\n    \"titulo\": \"¿Qué queda de una estrategia de IA cuando tiene que operar en tiempo real?\",\n    \"resumen\": \"Un estudio propone comparar las mismas estrategias con datos históricos, simulación en directo y operaciones reales.\",\n    \"fuente\": \"https://arxiv.org/abs/2609.34510\",\n    \"evidencia\": \"Prepublicación\"\n  },\n  {\n    \"slug\": \"vla\",\n    \"tema\": \"Robótica\",\n    \"fecha_fuente\": \"2026-11-10\",\n    \"titulo\": \"¿Qué tiene que aprender un robot para guardar una taza?\",\n    \"resumen\": \"Google DeepMind presentó Gemini Robotics 2.5, que combina lo que ve un robot con instrucciones para elegir movimientos.\",\n    \"fuente\": \"https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/\",\n    \"evidencia\": \"Fabricante\"\n  },\n  {\n    \"slug\": \"marcha\",\n    \"tema\": \"Neuronas\",\n    \"fecha_fuente\": \"2023\",\n    \"titulo\": \"Un puente digital ayudó a una persona a volver a caminar\",\n    \"resumen\": \"Un sistema conectó señales del cerebro con estimulación de la médula espinal en una persona con lesión medular.\",\n    \"fuente\": \"https://www.nature.com/articles/s41586-023-06094-5\",\n    \"evidencia\": \"Artículo revisado\"\n  },\n  {\n    \"slug\": \"kinome\",\n    \"tema\": \"IA\",\n    \"fecha_fuente\": \"2026-12-10\",\n    \"titulo\": \"Un mapa con más de 150 millones de predicciones sobre señales celulares\",\n    \"resumen\": \"DeepMind y EMBL-EBI publicaron predicciones para seis especies, incluida la humana, sobre cómo unas proteínas transmiten señales a otras.\",\n    \"fuente\": \"https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/\",\n    \"evidencia\": \"Anuncio científico\"\n  },\n  {\n    \"slug\": \"publicidad\",\n    \"tema\": \"Mercados\",\n    \"fecha_fuente\": \"2024\",\n    \"titulo\": \"Dos firmas acordaron pagar 400.000 dólares por afirmaciones engañosas sobre IA\",\n    \"resumen\": \"La SEC estadounidense anunció acuerdos con Delphia y Global Predictions por declaraciones sobre el uso de inteligencia artificial en sus servicios.\",\n    \"fuente\": \"https://www.sec.gov/newsroom/press-releases/2024-36\",\n    \"evidencia\": \"Regulador de EE. UU.\"\n  },\n  {\n    \"slug\": \"capas\",\n    \"tema\": \"Robótica\",\n    \"fecha_fuente\": \"2026-12-01\",\n    \"titulo\": \"Un robot apila materiales tan finos que importa el ángulo de cada capa\",\n    \"resumen\": \"Un equipo presentó un sistema guiado por IA para construir estructuras con materiales bidimensionales superpuestos.\",\n    \"fuente\": \"https://www.nature.com/articles/s44460-026-00144-x\",\n    \"evidencia\": \"Artículo científico\"\n  },\n  {\n    \"slug\": \"honda\",\n    \"tema\": \"Neuronas\",\n    \"fecha_fuente\": \"2026-10-12\",\n    \"titulo\": \"Neuronas vivas ayudaron a un agente a orientarse en un mundo virtual\",\n    \"resumen\": \"Cortical Labs y Honda comunicaron más de 4.000 horas de interacción con un entorno simulado usando 26 equipos CL1.\",\n    \"fuente\": \"https://www.corticallabs.com/press/living-neurons-learn-to-navigate/\",\n    \"evidencia\": \"Fabricante\"\n  },\n  {\n    \"slug\": \"doom\",\n    \"tema\": \"Neuronas\",\n    \"fecha_fuente\": \"2026-02-25\",\n    \"titulo\": \"Neuronas jugando a DOOM, ¿qué prueba el video?\",\n    \"resumen\": \"Cortical Labs mostró cómo conectar neuronas vivas a un videojuego. La historia circuló después en X y Reddit.\",\n    \"fuente\": \"https://www.youtube.com/watch?v=yRV8fSw6HaE\",\n    \"evidencia\": \"Demostración\"\n  },\n  {\n    \"slug\": \"voz\",\n    \"tema\": \"Neuronas\",\n    \"fecha_fuente\": \"2025\",\n    \"titulo\": \"Una persona con ELA pudo escuchar una voz sintética mientras intentaba hablar\",\n    \"resumen\": \"Una neuroprótesis transformó actividad cerebral registrada mediante 256 microelectrodos en voz, con respuesta auditiva inmediata.\",\n    \"fuente\": \"https://www.nature.com/articles/s41586-025-09127-3\",\n    \"evidencia\": \"Artículo científico\"\n  },\n  {\n    \"slug\": \"swift\",\n    \"tema\": \"Robótica\",\n    \"fecha_fuente\": \"2023\",\n    \"titulo\": \"Swift compitió contra campeones de carreras de drones\",\n    \"resumen\": \"Un dron autónomo combinó aprendizaje por refuerzo con sensores a bordo para enfrentarse a pilotos profesionales en un circuito físico.\",\n    \"fuente\": \"https://www.nature.com/articles/s41586-023-06419-4\",\n    \"evidencia\": \"Artículo científico\"\n  },\n  {\n    \"slug\": \"alphaevolve\",\n    \"tema\": \"IA\",\n    \"fecha_fuente\": \"2025-05-14\",\n    \"titulo\": \"Una IA encontró cómo aprovechar mejor los centros de datos de Google\",\n    \"resumen\": \"Google atribuye a una mejora de AlphaEvolve la recuperación media del 0,7 % de sus recursos mundiales de cómputo.\",\n    \"fuente\": \"https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/\",\n    \"evidencia\": \"Fabricante\"\n  },\n  {\n    \"slug\": \"ciclones\",\n    \"tema\": \"IA\",\n    \"fecha_fuente\": \"2026-08-06\",\n    \"titulo\": \"La IA que calcula varios futuros posibles para un huracán\",\n    \"resumen\": \"Durante la temporada atlántica de 2025, el Centro Nacional de Huracanes de EE. UU. recibió predicciones experimentales del sistema WN-C.\",\n    \"fuente\": \"https://www.nature.com/articles/s41586-026-10953-2\",\n    \"evidencia\": \"Artículo científico\"\n  }\n].map(json=>({json}));"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Elegir tres",
+      "parameters": {
+        "jsCode": "'use strict';\n// Las mismas reglas se ejecutan en Node y en el nodo Code de n8n.\nfunction seleccionar(filas) {\n  const urls = new Set(), temas = new Set(), edicion = [], registro = [];\n  for (const f of filas) {\n    let motivo = '';\n    if (!['tema','titulo','resumen','fuente','fecha_fuente','evidencia'].every(k => typeof f[k] === 'string' && f[k].trim())) motivo = 'incompleta';\n    else if (!/^https:\\/\\/[a-z0-9.-]+\\.[a-z]{2,}(\\/[^\\s]*)?$/i.test(f.fuente)) motivo = 'revisar enlace';\n    else if (urls.has(f.fuente)) motivo = 'fuente repetida';\n    else if (edicion.length === 3) motivo = 'reserva';\n    else if (temas.has(f.tema)) motivo = 'tema cubierto';\n    else {\n      const {titulo,tema,fecha_fuente,resumen,fuente,evidencia} = f;\n      edicion.push({titulo,tema,fecha_fuente,resumen,fuente,evidencia});\n      urls.add(fuente); temas.add(tema); motivo = 'preselección';\n    }\n    registro.push({id:f.slug || '?',motivo});\n  }\n  return {estado:'revisión humana',edicion,registro};\n}\nreturn [{json:seleccionar($input.all().map(i=>i.json))}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        480,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Inicio manual": {
+      "main": [
+        [
+          {
+            "node": "Ejemplo local",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ejemplo local": {
+      "main": [
+        [
+          {
+            "node": "Elegir tres",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
